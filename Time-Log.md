@@ -1,5 +1,5 @@
 - 05/06/16: 1 hour setting up environment
 - 05/07/16: 30 minutes creating JSP file template
-- 05/08/16: 7:25
+- 05/08/16: 3.5 hours building first crawler
 
-#### Total Hours: 1.5
+#### Total Hours: 5
