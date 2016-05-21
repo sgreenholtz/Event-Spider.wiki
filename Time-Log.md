@@ -2,6 +2,6 @@
 - 05/07/16: 30 minutes creating JSP file template
 - 05/08/16: 3.5 hours building first crawler
 - 05/20/16: 2 hours working on login pages
-- 05/21/16: 12:39
+- 05/21/16: 1 hour working on database connection
 
-#### Total Hours: 7
+#### Total Hours: 8
