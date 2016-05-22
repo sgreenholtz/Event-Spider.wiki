@@ -3,6 +3,6 @@
 - 05/08/16: 3.5 hours building first crawler
 - 05/20/16: 2 hours working on login pages
 - 05/21/16: 1 hour working on database connection
-- 05/22/16: 1 hour working on database connection. 11:50
+- 05/22/16: 2 hours working on database connection.
 
-#### Total Hours: 9
+#### Total Hours: 10
