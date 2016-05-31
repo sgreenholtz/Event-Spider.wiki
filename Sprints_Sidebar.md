@@ -1,1 +1,0 @@
-[First Task](https://github.com/greenholtz/Event-Spider/wiki/firsttask)
