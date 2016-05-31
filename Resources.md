@@ -1,4 +1,4 @@
-### Libraries
+## Libraries
 
 ##### Crawlers
 - [Crawler4J] (https://github.com/yasserg/crawler4j)
@@ -10,5 +10,5 @@
 - [Eventbrite] (http://developer.eventbrite.com/)
 - [MeetUp] (http://www.meetup.com/meetup_api/)
 
-### Tutorials
+## Tutorials
 - [Creating Java Event Calendar] (http://blog.javaplanner.com/creating-a-simple-java-event-calendar/)
