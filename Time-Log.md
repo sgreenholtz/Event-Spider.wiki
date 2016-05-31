@@ -4,5 +4,6 @@
 - 05/20/16: 2 hours working on login pages
 - 05/21/16: 1 hour working on database connection
 - 05/22/16: 2 hours working on database connection.
+- 05/31/16: 1 hour planning development process and researching
 
-#### Total Hours: 10
+#### Total Hours: 11
