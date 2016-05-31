@@ -7,6 +7,7 @@
 
 ##### Event Website APIs
 - [Eventful] (http://api.eventful.com/docs)
+- [Eventful Java on Github] (https://github.com/eventful/eventful_java)
 - [Eventbrite] (http://developer.eventbrite.com/)
 - [MeetUp] (http://www.meetup.com/meetup_api/)
 
