@@ -11,6 +11,10 @@
 - [Eventbrite] (http://developer.eventbrite.com/)
 - [MeetUp] (http://www.meetup.com/meetup_api/)
 
+##### Other
+- [Lucene Search] (http://lucene.apache.org/core/)
+- [Sphinx Search] (http://sphinxsearch.com/)
+
 ## Tutorials
 - [Creating Java Event Calendar] (http://blog.javaplanner.com/creating-a-simple-java-event-calendar/)
 - [Pre-made Java Event Calendar] (https://java.daypilot.org/calendar/)
