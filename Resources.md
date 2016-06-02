@@ -16,3 +16,6 @@
 - [Pre-made Java Event Calendar] (https://java.daypilot.org/calendar/)
 - [Java Appointment Calendar] (http://people.clarkson.edu/~jmatthew/cs450.archive/cs450.fa2001/proj/macCalendar/)
 - [Tutorial's Point Event Calendar] (http://www.tutorialspoint.com/listtutorial/Creating-a-Simple-Java-Event-Calendar/4239)
+
+## Other
+- [Full Text Indexing for MySql] (https://dev.mysql.com/doc/refman/5.6/en/innodb-fulltext-index.html)
