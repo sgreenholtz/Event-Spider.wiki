@@ -5,5 +5,6 @@
 - 05/21/16: 1 hour working on database connection
 - 05/22/16: 2 hours working on database connection.
 - 05/31/16: 1 hour planning development process and researching
+- 06/02/16: 1 hour creating search MVC
 
-#### Total Hours: 11
+#### Total Hours: 12
