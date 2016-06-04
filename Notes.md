@@ -12,3 +12,6 @@
 
 ##### Search Results
 * Filter by: title, date, cost, location?
+
+##### Database Errors
+* Change the database URL to the simplest possible: jdbc:mysql://HOST:PORT/DB_NAME
