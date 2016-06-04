@@ -1,7 +1,7 @@
 ```
 USE EventSpider;
 
-CREATE IF NOT EXISTS Users (
+CREATE TABLE IF NOT EXISTS Users (
 user_id INT AUTO_INCREMENT,
 email VARCHAR(255) UNIQUE,
 password VARCHAR(32) NOT NULL,
@@ -11,7 +11,7 @@ role VARCHAR(30) DEFAULT 'Member',
 PRIMARY KEY (user_id)
 );
 
-CREATE IF NOT EXISTS Events (
+CREATE TABLE IF NOT EXISTS Events (
 event_id INT,
 title VARCHAR(255),
 url VARCHAR(255),
@@ -25,7 +25,7 @@ postal_code VARCHAR(30),
 PRIMARY KEY (event_id)
 );
 
-CREATE IF NOT EXISTS UserSavedEvents (
+CREATE TABLE IF NOT EXISTS UserSavedEvents (
 user_id INT,
 event_id INT,
 PRIMARY KEY (user_id, event_id)
