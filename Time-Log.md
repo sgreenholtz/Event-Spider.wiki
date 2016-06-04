@@ -6,5 +6,6 @@
 - 05/22/16: 2 hours working on database connection.
 - 05/31/16: 1 hour planning development process and researching
 - 06/02/16: 1 hour creating search MVC
+- 06/04/16: 1.5 hours creating local database and server for testing
 
-#### Total Hours: 12
+#### Total Hours: 13.5
