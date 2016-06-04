@@ -1,5 +1,5 @@
 ```
-USE Event-Spider;
+USE EventSpider;
 
 CREATE IF NOT EXISTS Users (
 user_id INT AUTO_INCREMENT,
