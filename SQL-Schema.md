@@ -12,7 +12,7 @@ PRIMARY KEY (user_id)
 );
 
 CREATE TABLE IF NOT EXISTS Events (
-event_id INT,
+event_id INT AUTO_INCREMENT,
 title VARCHAR(255),
 url VARCHAR(255),
 description TEXT,
