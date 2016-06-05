@@ -7,5 +7,6 @@
 - 05/31/16: 1 hour planning development process and researching
 - 06/02/16: 1 hour creating search MVC
 - 06/04/16: 1.5 hours creating local database and server for testing. 2 hours coding local event add
+- 06/05/16: 2 hours working on Search function and event bean creation
 
-#### Total Hours: 15.5
+#### Total Hours: 17.5
