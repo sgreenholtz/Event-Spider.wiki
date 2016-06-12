@@ -10,6 +10,6 @@
 - 06/05/16: 2 hours working on Search function and event bean creation
 - 06/06/16: 1 hour finishing Search function and setting up testing module
 - 06/11/16: 1.25 hour setting up test database add and delete.
-- 06/12/16: 1.25 hour creating and passing database tests. 11:05
+- 06/12/16: 1.25 hour creating and passing database test. 2.5 hours writing search tests.
 
-#### Total Hours: 21
+#### Total Hours: 23.5
