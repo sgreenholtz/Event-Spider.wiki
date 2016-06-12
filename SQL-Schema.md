@@ -1,5 +1,6 @@
 ```
 USE EventSpider;
+USE EventSpiderTest; (Test Database)
 
 CREATE TABLE IF NOT EXISTS Users (
 user_id INT AUTO_INCREMENT,
@@ -30,4 +31,5 @@ user_id INT,
 event_id INT,
 PRIMARY KEY (user_id, event_id)
 );
+
 ```
