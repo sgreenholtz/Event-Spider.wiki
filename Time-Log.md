@@ -9,6 +9,6 @@
 - 06/04/16: 1.5 hours creating local database and server for testing. 2 hours coding local event add
 - 06/05/16: 2 hours working on Search function and event bean creation
 - 06/06/16: 1 hour finishing Search function and setting up testing module
-- 06/11/16: 7:44
+- 06/11/16: 1 hour setting up test database add and delete.
 
-#### Total Hours: 18.5
+#### Total Hours: 19.5
