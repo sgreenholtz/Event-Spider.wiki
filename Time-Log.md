@@ -11,6 +11,6 @@
 - 06/06/16: 1 hour finishing Search function and setting up testing module
 - 06/11/16: 1.25 hour setting up test database add and delete.
 - 06/12/16: 1.25 hour creating and passing database test. 2.5 hours writing search tests.
-- 06/13/16: 16.5 mins. 7:02
+- 06/13/16: 1 hour finishing tests and starting event details view
 
-#### Total Hours: 23.5
+#### Total Hours: 24.5
