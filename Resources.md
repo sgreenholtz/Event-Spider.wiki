@@ -23,3 +23,4 @@
 
 ## Other
 - [Full Text Indexing for MySql] (https://dev.mysql.com/doc/refman/5.6/en/innodb-fulltext-index.html)
+- [Open Graph Protocol] (http://ogp.me/)
