@@ -1,4 +1,4 @@
-#### First Task
+#### Openshift Stuff
 | Done | Date | Task | Hours |
 | ---- | ---- | ---- | ----- |
 | N | | Connect to the database | |
@@ -8,8 +8,8 @@
 | Done | Date | Task | Hours |
 | ---- | ---- | ---- | ----- |
 | N | | Connect to API | |
-| Y | 06/13/16 | Search view | |
-| N | | Event list display based on search | |
+| Y | 06/13/16 | Search view | 6.5 |
+| Y | 06/13/16 | Event list display based on search | 1 hourish? |
 | N | | Event detail display view | |
 | N | | Save event to user account | |
 | N | | View saved events as a list | |
