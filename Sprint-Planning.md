@@ -8,7 +8,7 @@
 | Done | Date | Task | Hours |
 | ---- | ---- | ---- | ----- |
 | N | | Connect to API | |
-| N | | Search view | |
+| Y | 06/13/16 | Search view | |
 | N | | Event list display based on search | |
 | N | | Event detail display view | |
 | N | | Save event to user account | |
