@@ -14,5 +14,6 @@
 - 06/13/16: 1 hour finishing tests and starting event details view
 - 06/15/16: 1 hour adding all the events fields to the Bean and to the add event page
 - 06/18/16: 1 hour working on adding events to the database
+- 06/19/16: 9:25
 
 #### Total Hours: 26.5
