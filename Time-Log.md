@@ -13,6 +13,6 @@
 - 06/12/16: 1.25 hour creating and passing database test. 2.5 hours writing search tests.
 - 06/13/16: 1 hour finishing tests and starting event details view
 - 06/15/16: 1 hour adding all the events fields to the Bean and to the add event page
-- 06/18/16: 7:53
+- 06/18/16: 8:46
 
 #### Total Hours: 25.5
