@@ -15,6 +15,6 @@
 - 06/15/16: 1 hour adding all the events fields to the Bean and to the add event page
 - 06/18/16: 1 hour working on adding events to the database
 - 06/19/16: 1 hour finishing code to add sample events to database and adding them all.
-- 06/22/16: 1 hour adding the Sources table to the database. 8:50
+- 06/22/16: 1 hour adding the Sources table to the database. 30 minutes working on the event details view
 
-#### Total Hours: 28.5
+#### Total Hours: 29
