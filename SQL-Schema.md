@@ -23,6 +23,7 @@ venue_address VARCHAR(255),
 city VARCHAR(255),
 state VARCHAR(30),
 postal_code VARCHAR(30),
+source_id INT,
 PRIMARY KEY (event_id)
 );
 
@@ -32,4 +33,11 @@ event_id INT,
 PRIMARY KEY (user_id, event_id)
 );
 
+CREATE TABLE IF NOT EXISTS Sources (
+source_id INT AUTO_INCREMENT,
+source_name VARCHAR(225),
+source_url VARCHAR(225),
+API TINYINT,
+PRIMARY KEY (source_id)
+);
 ```
