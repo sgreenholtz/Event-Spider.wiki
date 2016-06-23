@@ -38,6 +38,8 @@ source_id INT AUTO_INCREMENT,
 source_name VARCHAR(225),
 source_url VARCHAR(225),
 API TINYINT,
+RSS TINYINT,
+rss_url VARCHAR(225),
 PRIMARY KEY (source_id)
 );
 ```
