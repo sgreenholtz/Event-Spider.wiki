@@ -10,7 +10,7 @@
 | N | | Connect to API | |
 | Y | 06/13/16 | Search view | 6.5 |
 | Y | 06/13/16 | Event list display based on search | 1 hourish? |
-| N | | Event detail display view | |
+| Y | 06/25/16 | Event detail display view | 2 hours |
 | N | | Save event to user account | |
 | N | | View saved events as a list | |
 
