@@ -17,6 +17,6 @@
 - 06/19/16: 1 hour finishing code to add sample events to database and adding them all.
 - 06/22/16: 1 hour adding the Sources table to the database. 30 minutes working on the event details view
 - 06/25/16: 1 hour working on Event Details view and date formatting
-- 06/26/16: 2.5 hours changing the layout of the search results table and fixing the associated servlet errors. 11:45
+- 06/26/16: 2.5 hours changing the layout of the search results table and fixing the associated servlet errors. 15 minutes starting Lucene set up.
 
-#### Total Hours: 32.5
+#### Total Hours: 32.75
