@@ -2,7 +2,10 @@
 | Done | Date | Task | Hours |
 | ---- | ---- | ---- | ----- |
 | N | | Connect to the database | |
-| N | | Fix servlet errors | |
+| Y | 06/25/16 | Fix servlet errors | About 1 |
+
+##### Notes
+* Servlet errors were happening because of pathing and using href instead of src in tags
 
 #### Sprint 1
 | Done | Date | Task | Hours |
