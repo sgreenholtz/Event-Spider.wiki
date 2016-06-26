@@ -17,5 +17,6 @@
 - 06/19/16: 1 hour finishing code to add sample events to database and adding them all.
 - 06/22/16: 1 hour adding the Sources table to the database. 30 minutes working on the event details view
 - 06/25/16: 1 hour working on Event Details view and date formatting
+- 06/26/16: 9:10
 
 #### Total Hours: 30
