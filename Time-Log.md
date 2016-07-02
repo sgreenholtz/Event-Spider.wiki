@@ -19,6 +19,6 @@
 - 06/25/16: 1 hour working on Event Details view and date formatting
 - 06/26/16: 2.5 hours changing the layout of the search results table and fixing the associated servlet errors. 15 minutes starting Lucene set up.
 - 06/28/16: 1 hour working on Lucene indexing code
-- 07/02/16: 8:21
+- 07/02/16: 15 minutes doing code cleanup per Paula. 8:37
 
 #### Total Hours: 33.75
