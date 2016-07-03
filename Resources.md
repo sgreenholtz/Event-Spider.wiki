@@ -16,10 +16,8 @@
 - [Sphinx Search] (http://sphinxsearch.com/)
 
 ## Tutorials
-- [Creating Java Event Calendar] (http://blog.javaplanner.com/creating-a-simple-java-event-calendar/)
-- [Pre-made Java Event Calendar] (https://java.daypilot.org/calendar/)
-- [Java Appointment Calendar] (http://people.clarkson.edu/~jmatthew/cs450.archive/cs450.fa2001/proj/macCalendar/)
-- [Tutorial's Point Event Calendar] (http://www.tutorialspoint.com/listtutorial/Creating-a-Simple-Java-Event-Calendar/4239)
+- [Lucene Tutorial] (http://www.tutorialspoint.com/lucene/lucene_environment.htm)
+- [JSON Parsing Tutorial] (https://androidbeasts.wordpress.com/2015/08/04/json-parsing-tutorial/)
 
 ## Other
 - [Full Text Indexing for MySql] (https://dev.mysql.com/doc/refman/5.6/en/innodb-fulltext-index.html)
