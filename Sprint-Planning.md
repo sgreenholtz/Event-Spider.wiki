@@ -10,7 +10,7 @@
 #### Sprint 1
 | Done | Date | Task | Hours |
 | ---- | ---- | ---- | ----- |
-| N | | Connect to API | |
+| Y | 07/04/16 | Connect to API | 3.25 |
 | Y | 06/13/16 | Search view | 6.5 |
 | Y | 06/13/16 | Event list display based on search | 1 hourish? |
 | Y | 06/25/16 | Event detail display view | 2 hours |
