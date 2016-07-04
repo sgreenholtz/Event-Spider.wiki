@@ -21,5 +21,6 @@
 - 06/28/16: 1 hour working on Lucene indexing code
 - 07/02/16: 15 minutes doing code cleanup per Paula. 30 minutes writing Lucene code.
 - 07/03/16: 1 hour fixing Searcher code. 15 minutes writing a Tester class. 1 hour 15 minutes connecting to Eventful API and starting Servlet to access it.
+- 07/04/16: 7:45
 
 #### Total Hours: 37
