@@ -23,6 +23,6 @@
 - 07/03/16: 1 hour fixing Searcher code. 15 minutes writing a Tester class. 1 hour 15 minutes connecting to Eventful API and starting Servlet to access it.
 - 07/04/16: 2 hours working on Eventful JSON processing
 - 07/08/16: 1 hour on JSON parsing
-- 07/09/16: 2 hours finishing JSON parsing and Eventful search event view.
+- 07/09/16: 2 hours finishing JSON parsing and Eventful search event view. 1.5 hours working on Event to User database add and error processing
 
-#### Total Hours: 42
+#### Total Hours: 43.5
