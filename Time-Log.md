@@ -24,6 +24,6 @@
 - 07/04/16: 2 hours working on Eventful JSON processing
 - 07/08/16: 1 hour on JSON parsing
 - 07/09/16: 2 hours finishing JSON parsing and Eventful search event view. 1.5 hours working on Event to User database add and error processing
-- 07/10/16: 8
+- 07/10/16: 2 hours working on User Event saving and displaying.
 
-#### Total Hours: 43.5
+#### Total Hours: 45.5
