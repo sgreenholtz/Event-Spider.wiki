@@ -26,5 +26,6 @@
 - 07/09/16: 2 hours finishing JSON parsing and Eventful search event view. 1.5 hours working on Event to User database add and error processing
 - 07/10/16: 2 hours working on User Event saving and displaying.
 - 07/12/16: 1.5 hours working on Lucene error
+- 07/15/16: 6:04 
 
 #### Total Hours: 47
