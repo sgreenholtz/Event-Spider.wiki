@@ -10,6 +10,7 @@
 | Date | Search | Time |
 | ---- | ------ | ---- |
 | 7/16 | Madison | 3.65 |
+| 7/16 | New York City | 27.65 |
 
 #### 100 Results
 | Date | Search | Time |
