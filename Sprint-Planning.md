@@ -14,8 +14,8 @@
 | Y | 06/13/16 | Search view | 6.5 |
 | Y | 06/13/16 | Event list display based on search | 1 hourish? |
 | Y | 06/25/16 | Event detail display view | 2 hours |
-| N | | Save event to user account | |
-| N | | View saved events as a list | |
+| Y | 07/10/16 | Save event to user account | 3 hours |
+| Y | 07/15/16 | View saved events as a list | 2 hours |
 
 ##### Notes
 * Create dummy tables and develop views locally based on the values returned by the API
