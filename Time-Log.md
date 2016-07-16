@@ -27,6 +27,6 @@
 - 07/10/16: 2 hours working on User Event saving and displaying.
 - 07/12/16: 1.5 hours working on Lucene error
 - 07/15/16: 1.5 hours working on My Events viewing and Search Results Details viewing
-- 07/16/16: 2.5 hours fixing Lucene error and implementing Lucene search in web program
+- 07/16/16: 2.5 hours fixing Lucene error and implementing Lucene search in web program. 11:45
 
 #### Total Hours: 51
