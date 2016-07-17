@@ -28,6 +28,6 @@
 - 07/12/16: 1.5 hours working on Lucene error
 - 07/15/16: 1.5 hours working on My Events viewing and Search Results Details viewing
 - 07/16/16: 2.5 hours fixing Lucene error and implementing Lucene search in web program. 2 hours adding Datatables for search results
-- 07/17/16: 1 hour fixing page redirecting for "Go back to list" and trying to implement Datatables. 10:30
+- 07/17/16: 1 hour fixing page redirecting for "Go back to list" and trying to implement Datatables. 1 hour working on page redirecting from log in on Event Details page.
 
-#### Total Hours: 53
+#### Total Hours: 54
