@@ -29,5 +29,7 @@
 - 07/15/16: 1.5 hours working on My Events viewing and Search Results Details viewing
 - 07/16/16: 2.5 hours fixing Lucene error and implementing Lucene search in web program. 2 hours adding Datatables for search results
 - 07/17/16: 1 hour fixing page redirecting for "Go back to list" and trying to implement Datatables. 1 hour working on page redirecting from log in on Event Details page.
+- 07/21/16: 30 minutes working on Nutch configuration
+- 07/23/16: 1.5 hours working on Nutch/Solr/ZooKeeper configuration
 
-#### Total Hours: 54
+#### Total Hours: 56
