@@ -31,6 +31,6 @@
 - 07/17/16: 1 hour fixing page redirecting for "Go back to list" and trying to implement Datatables. 1 hour working on page redirecting from log in on Event Details page.
 - 07/21/16: 30 minutes working on Nutch configuration
 - 07/23/16: 2.5 hours working on Nutch/Solr/ZooKeeper configuration
-- 07/24/16: 3 hours creating error files, working on Search-without-login, and a little Nutch/Solr configuring.
+- 07/24/16: 3 hours creating error files, working on Search-without-login, and a little Nutch/Solr configuring. 30 minutes learning script running from inside Java
 
-#### Total Hours: 60
+#### Total Hours: 60.5
