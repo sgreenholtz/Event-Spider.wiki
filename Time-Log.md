@@ -32,5 +32,6 @@
 - 07/21/16: 30 minutes working on Nutch configuration
 - 07/23/16: 2.5 hours working on Nutch/Solr/ZooKeeper configuration
 - 07/24/16: 3 hours creating error files, working on Search-without-login, and a little Nutch/Solr configuring. 30 minutes learning script running from inside Java. 15 minutes rewriting ReadMe
+- 07/26/16: 45 minutes working on Nutch/Solr config
 
-#### Total Hours: 60.75
+#### Total Hours: 61.5
