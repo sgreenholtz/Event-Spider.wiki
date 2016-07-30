@@ -34,5 +34,6 @@
 - 07/24/16: 3 hours creating error files, working on Search-without-login, and a little Nutch/Solr configuring. 30 minutes learning script running from inside Java. 15 minutes rewriting ReadMe
 - 07/26/16: 45 minutes working on Nutch/Solr config
 - 07/29/16: 1.5 hours working on Mavenizing the project to complete successful web build
+- 07/30/16: 2.5 hours working on Maven, successful Nutch/Solr index with single site
 
-#### Total Hours: 63
+#### Total Hours: 65.5
