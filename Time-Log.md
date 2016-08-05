@@ -35,5 +35,7 @@
 - 07/26/16: 45 minutes working on Nutch/Solr config
 - 07/29/16: 1.5 hours working on Mavenizing the project to complete successful web build
 - 07/30/16: 2.5 hours working on Maven, successful Nutch/Solr index with single site
+- 07/31/16: 2 hour working on Nutch/Solr
+- 08/05/16: 1.5 hour creating new module for web service
 
-#### Total Hours: 65.5
+#### Total Hours: 69
