@@ -38,5 +38,6 @@
 - 07/31/16: 2 hour working on Nutch/Solr
 - 08/05/16: 1.5 hour creating new module for web service
 - 08/06/16: 2 hours configuring Tomcat
+- 08/07/16: 3 hours configuring Tomcat and working on JSON parser
 
-#### Total Hours: 71
+#### Total Hours: 74
