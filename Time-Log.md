@@ -39,5 +39,7 @@
 - 08/05/16: 1.5 hour creating new module for web service
 - 08/06/16: 2 hours configuring Tomcat
 - 08/07/16: 3 hours configuring Tomcat and working on JSON parser
+- 08/12/16: 1 hour working on JSON parser tests
+- 08/13/16: 7:30
 
-#### Total Hours: 74
+#### Total Hours: 75
