@@ -41,5 +41,6 @@
 - 08/07/16: 3 hours configuring Tomcat and working on JSON parser
 - 08/12/16: 1 hour working on JSON parser tests
 - 08/13/16: 2 hours working on RSS parsing
+- 08/14/16: 2 hours working on RSS parsing and unit tests
 
-#### Total Hours: 77
+#### Total Hours: 79
