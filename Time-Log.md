@@ -42,5 +42,6 @@
 - 08/12/16: 1 hour working on JSON parser tests
 - 08/13/16: 2 hours working on RSS parsing
 - 08/14/16: 2 hours working on RSS parsing and unit tests
+- 08/17/16: 1 hour recreating work environment on new machine and writing scripts to run Solr and Nutch
 
-#### Total Hours: 79
+#### Total Hours: 80
