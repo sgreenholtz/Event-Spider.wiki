@@ -1,5 +1,5 @@
 ```
-USE EventSpider;
+USE eventspider;
 USE EventSpiderTest; (Test Database)
 
 CREATE TABLE IF NOT EXISTS Users (
