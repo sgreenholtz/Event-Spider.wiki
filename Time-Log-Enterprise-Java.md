@@ -1,5 +1,6 @@
 - 09/05/16: 1 hour working on Spring Boot conversion
 - 09/10/16: 1 hour working on screen mock-ups
 - 09/11/16: 1 hour uploading screen mock-ups and fixing build errors. 30 minutes updating repo to not include local config files
+- 09/18/16: 4.5 hours implementing Hibernate and log4j within project for EventHandler operations
 
-#### Total: 3.5 hours
+#### Total: 8 hours
