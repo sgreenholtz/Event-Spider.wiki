@@ -4,5 +4,6 @@
 - 09/18/16: 4.5 hours implementing Hibernate and log4j within project for EventHandler operations
 - 09/19/16: 2 hours working on Spring implementation
 - 09/24/16: 4 hours working on Spring implementation and creating User DAO
+- 09/25/16: 2 hours writing test for UserHandler DAO
 
-#### Total: 14 hours
+#### Total: 16 hours
