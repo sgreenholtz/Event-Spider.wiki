@@ -3,5 +3,6 @@
 - 09/11/16: 1 hour uploading screen mock-ups and fixing build errors. 30 minutes updating repo to not include local config files
 - 09/18/16: 4.5 hours implementing Hibernate and log4j within project for EventHandler operations
 - 09/19/16: 2 hours working on Spring implementation
+- 09/24/16: 4 hours working on Spring implementation and creating User DAO
 
-#### Total: 10 hours
+#### Total: 14 hours
