@@ -8,17 +8,17 @@ email VARCHAR(255) UNIQUE,
 pass VARCHAR(255) NOT NULL,
 first_name VARCHAR(255),
 last_name VARCHAR(255),
-role VARCHAR(30) DEFAULT 'Member',
 PRIMARY KEY (user_id)
 );
 
 CREATE TABLE IF NOT EXISTS Events (
-event_id INT AUTO_INCREMENT,
+event_id VARCHAR(32),
 title VARCHAR(255),
 url VARCHAR(255),
 description TEXT,
-start_time DATETIME,
-stop_time DATETIME,
+start_date DATE,
+start_time TIME,
+end_time TIME,
 venue_address VARCHAR(255),
 city VARCHAR(255),
 state VARCHAR(30),
