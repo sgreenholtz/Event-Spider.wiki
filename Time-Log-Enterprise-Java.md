@@ -5,5 +5,6 @@
 - 09/19/16: 2 hours working on Spring implementation
 - 09/24/16: 4 hours working on Spring implementation and creating User DAO
 - 09/25/16: 2 hours writing test for UserHandler DAO. 2 hours translating search function into Spring
-- 10/01/16: 12:06
-#### Total: 18 hours
+- 10/01/16: 2.5 hours updating the Add Manual Event function
+
+#### Total: 20.5 hours
