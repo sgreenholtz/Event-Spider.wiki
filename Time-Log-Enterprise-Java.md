@@ -8,6 +8,6 @@
 - 10/01/16: 2.5 hours updating the Add Manual Event function
 - 10/02/16: 2.5 hours adding indexing using Hibernate
 - 10/10/16: 1 hour working on Hibernate indexing
-- 10/11/16: 7:20
+- 10/11/16: 2 hours working on Hibernate indexing
 
-#### Total: 24 hours
+#### Total: 26 hours
