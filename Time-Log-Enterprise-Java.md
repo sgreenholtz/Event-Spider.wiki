@@ -7,5 +7,7 @@
 - 09/25/16: 2 hours writing test for UserHandler DAO. 2 hours translating search function into Spring
 - 10/01/16: 2.5 hours updating the Add Manual Event function
 - 10/02/16: 2.5 hours adding indexing using Hibernate
+- 10/10/16: 1 hour working on Hibernate indexing
+- 10/11/16: 7:20
 
-#### Total: 23 hours
+#### Total: 24 hours
