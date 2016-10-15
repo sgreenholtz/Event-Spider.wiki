@@ -9,5 +9,6 @@
 - 10/02/16: 2.5 hours adding indexing using Hibernate
 - 10/10/16: 1 hour working on Hibernate indexing
 - 10/11/16: 2 hours working on Hibernate indexing
+- 10/14/16: 1 hour working on Hibernate indexing
 
-#### Total: 26 hours
+#### Total: 27 hours
