@@ -12,5 +12,6 @@
 - 10/14/16: 1 hour working on Hibernate indexing
 - 10/17/16: 1 hour working on Hibernate searching and Spring boot 
 - 10/20/16: 3.25 fixing the page load
+- 10/21/16: 7:04
 
 #### Total: 31.25 hours
