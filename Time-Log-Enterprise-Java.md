@@ -13,6 +13,6 @@
 - 10/17/16: 1 hour working on Hibernate searching and Spring boot 
 - 10/20/16: 3.25 fixing the page load
 - 10/21/16: 1.5 changing EventBean date field to LocalDate type and trying to get Hibernate to map it
-- 10/22/16: 8:20
+- 10/22/16: 1.5 hours. 3:39
 
 #### Total: 32.75 hours
