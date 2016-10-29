@@ -15,5 +15,6 @@
 - 10/21/16: 1.5 changing EventBean date field to LocalDate type and trying to get Hibernate to map it
 - 10/22/16: 2 hours working on EventHandlerTest
 - 10/23/16: 2 hours working on EventHandlerTest. 2.25 hours working on SearchHandler and SearchHandlerTest
+- 10/29/16: 3:21
 
 #### Total: 37 hours
