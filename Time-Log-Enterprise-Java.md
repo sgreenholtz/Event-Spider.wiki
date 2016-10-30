@@ -16,6 +16,6 @@
 - 10/22/16: 2 hours working on EventHandlerTest
 - 10/23/16: 2 hours working on EventHandlerTest. 2.25 hours working on SearchHandler and SearchHandlerTest
 - 10/29/16: 3.5 hours working on SearchHandler, EventfulSearch, and adding JQuery
-- 10/30/16: 1 hour. 2.16
+- 10/30/16: 1.75 hours working on EventfulSearch, and the search and display JSPs
 
-#### Total: 40.5 hours
+#### Total: 42.25 hours
