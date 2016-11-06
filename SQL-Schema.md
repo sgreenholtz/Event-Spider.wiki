@@ -12,9 +12,9 @@ PRIMARY KEY (user_id)
 );
 
 CREATE TABLE IF NOT EXISTS UserRoles (
-role_name VARCHAR(15),
+role INT(1),
 email VARCHAR(100),
-priority INT(1)
+PRIMARY KEY (role, email)
 );
 
 CREATE TABLE IF NOT EXISTS Events (
