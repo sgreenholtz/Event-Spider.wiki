@@ -11,6 +11,12 @@ last_name VARCHAR(255),
 PRIMARY KEY (user_id)
 );
 
+CREATE TABLE IF NOT EXISTS UserRoles (
+role_name VARCHAR(15),
+email VARCHAR(100),
+priority INT(1)
+);
+
 CREATE TABLE IF NOT EXISTS Events (
 event_id VARCHAR(32),
 title VARCHAR(255),
