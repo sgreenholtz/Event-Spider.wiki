@@ -19,5 +19,6 @@
 - 10/30/16: 1.75 hours working on EventfulSearch, and the search and display JSPs
 - 11/06/16: 5 hours working on user authentication
 - 11/12/16: 1.45 hours working on user authentication
+- 11/13/16: 1.5 hours working on launching to Digital Ocean
 
-#### Total: 49 hours
+#### Total: 50.5 hours
