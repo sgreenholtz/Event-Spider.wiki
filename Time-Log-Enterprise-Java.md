@@ -20,5 +20,6 @@
 - 11/06/16: 5 hours working on user authentication
 - 11/12/16: 1.45 hours working on user authentication
 - 11/13/16: 1.5 hours working on launching to Digital Ocean
+- 11/14/16: 2.5 hours working on user authentication and cleaning up branches
 
-#### Total: 50.5 hours
+#### Total: 53 hours
