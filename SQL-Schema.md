@@ -8,17 +8,12 @@ email VARCHAR(255) UNIQUE,
 pass VARCHAR(255) NOT NULL,
 first_name VARCHAR(255),
 last_name VARCHAR(255),
+roles INT,
 PRIMARY KEY (user_id)
 );
 
-CREATE TABLE IF NOT EXISTS UserRoles (
-role INT(1),
-email VARCHAR(100),
-PRIMARY KEY (role, email)
-);
-
 CREATE TABLE IF NOT EXISTS Events (
-event_id VARCHAR(32),
+event_id INT AUTO_INCREMENT,
 title VARCHAR(255),
 url VARCHAR(255),
 description TEXT,
