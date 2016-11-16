@@ -4,7 +4,7 @@
 - [x] Implement form-based auth 
 - [x] Begin implementing add/edit functionality
 - [x] The site is professional-looking (CSS, Bootstrap or some other framework are implemented)
-- [ ] Deploy your application on DigitalOcean
+- [x] Deploy your application on DigitalOcean
 - [x] If you are using a public api/web service, call the service from your application to retrieve the data you need (you may not have the response mapped to objects yet, but you can at least see the data is correctly returned)
-- [ ] Implement all changes based on peer and instructor feedback
+- [x] Implement all changes based on peer and instructor feedback
 - [ ] Write unit tests for all non-entity classes.
