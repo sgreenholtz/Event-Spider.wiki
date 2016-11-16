@@ -8,3 +8,5 @@
 - [x] If you are using a public api/web service, call the service from your application to retrieve the data you need (you may not have the response mapped to objects yet, but you can at least see the data is correctly returned)
 - [x] Implement all changes based on peer and instructor feedback
 - [ ] Write unit tests for all non-entity classes.
+- [ ] Complete profile view
+- [ ] Save user image in the file system and link to image in the database
