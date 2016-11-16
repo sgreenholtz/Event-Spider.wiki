@@ -23,4 +23,4 @@
 - 11/14/16: 2.5 hours working on user authentication and cleaning up branches
 - 11/15/16: 3 hours working on user authentication, drop down menu, and profile access
 
-#### Total: 53 hours
+#### Total: 56 hours
