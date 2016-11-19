@@ -22,5 +22,6 @@
 - 11/13/16: 1.5 hours working on launching to Digital Ocean
 - 11/14/16: 2.5 hours working on user authentication and cleaning up branches
 - 11/15/16: 3 hours working on user authentication, drop down menu, and profile access
+- 11/19/16: 2.5 hours working on search results and event details pages
 
-#### Total: 56 hours
+#### Total: 58.5 hours
