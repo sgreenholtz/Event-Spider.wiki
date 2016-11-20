@@ -6,10 +6,16 @@ CREATE TABLE IF NOT EXISTS Users (
 user_id INT AUTO_INCREMENT,
 email VARCHAR(255) UNIQUE,
 pass VARCHAR(255) NOT NULL,
-first_name VARCHAR(255),
-last_name VARCHAR(255),
 roles INT,
 PRIMARY KEY (user_id)
+);
+
+CREATE TABLE IF NOT EXISTS Profile (
+    user_id INT(11),
+    first_name varchar(50),
+    last_name varchar(100),
+    photo_path varchar(255),
+    PRIMARY KEY (user_id)
 );
 
 CREATE TABLE IF NOT EXISTS Events (
