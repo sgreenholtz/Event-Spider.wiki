@@ -23,5 +23,6 @@
 - 11/14/16: 2.5 hours working on user authentication and cleaning up branches
 - 11/15/16: 3 hours working on user authentication, drop down menu, and profile access
 - 11/19/16: 2.5 hours working on search results and event details pages
+- 11/20/16: 3.5 hours working on dropdown menu, search results, and profile page
 
-#### Total: 58.5 hours
+#### Total: 62 hours
