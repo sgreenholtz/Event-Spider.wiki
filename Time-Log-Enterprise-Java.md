@@ -25,5 +25,6 @@
 - 11/19/16: 2.5 hours working on search results and event details pages
 - 11/20/16: 7 hours working on dropdown menu, search results, and profile page.
 - 12/03/16: 1.5 hours working on form validation
+- 12/04/16: 6 hours refactoring code and working on styling and logo
 
-#### Total: 67 hours
+#### Total: 73 hours
