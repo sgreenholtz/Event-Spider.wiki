@@ -26,5 +26,7 @@
 - 11/20/16: 7 hours working on dropdown menu, search results, and profile page.
 - 12/03/16: 1.5 hours working on form validation
 - 12/04/16: 6 hours refactoring code and working on styling and logo
+- 12/06/16: 1.5 hours working on styling
+- Issue: 2016-12-06 21:26:24.252 ERROR 6906 --- [nio-8095-exec-6] eventspider.database.EventHandler        : org.hibernate.HibernateException: Illegal attempt to associate a collection with two open sessions. Collection : [eventspider.beans.User.events#1]
 
-#### Total: 73 hours
+#### Total: 74.5 hours
