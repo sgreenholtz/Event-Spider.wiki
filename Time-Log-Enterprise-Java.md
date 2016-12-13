@@ -28,5 +28,6 @@
 - 12/04/16: 6 hours refactoring code and working on styling and logo
 - 12/06/16: 1.5 hours working on styling
 - 12/10/16: 4 hours fixing database issue in Digital Ocean
+- 12/12/16: 2 hours fixing tests and adding styling
 
-#### Total: 78.5 hours
+#### Total: 80.5 hours
